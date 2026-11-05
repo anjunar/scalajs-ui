@@ -94,7 +94,7 @@ final class Calendar(
   override def compose(cursor: Cursor): Unit = {
     configure(using this)
     if (!monthChosen)
-      selectedDateProperty.get.foreach(date => visibleMonthProperty.set(YearMonth.from(date)))
+      visibleMonthProperty.set(YearMonth.from(selectedDateProperty.get.getOrElse(todayProperty.get)))
     focusedDateProperty.set(initialFocus())
 
     Seq(
