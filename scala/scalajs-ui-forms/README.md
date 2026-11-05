@@ -9,7 +9,7 @@ Model-bound forms and controls for Scala JS UI 1.0, including inputs, validation
 ## Installation
 
 ```scala
-libraryDependencies += "com.anjunar" %% "scalajs-ui-forms" % "1.1.6-SNAPSHOT"
+libraryDependencies += "com.anjunar" %% "scalajs-ui-forms" % "1.1.7"
 ```
 
 ## Quick start
